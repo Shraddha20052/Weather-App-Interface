@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WeatherPro</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body {
+  background: linear-gradient(to right, #141e30, #243b55);
+  color: white;
+}
+
+.box {
+  margin-top: 100px;
+}
+
+input {
+  border-radius: 30px !important;
+}
+
+button {
+  border-radius: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-dark shadow">
+  <div class="container-fluid">
+    <span class="navbar-brand">🌦 WeatherPro</span>
+    <a href="about2.html" class="btn btn-outline-light">About</a>
+  </div>
+</nav>
+
+<div class="container text-center box">
+  <h1 class="mb-3">Check Weather Instantly</h1>
+  <p>Enter your city to get live weather updates</p>
+
+  <input type="text" id="city" class="form-control w-50 mx-auto mt-4" placeholder="Enter city name">
+  <button onclick="saveCity()" class="btn btn-info mt-3 px-4">Search</button>
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
